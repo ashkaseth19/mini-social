@@ -1,0 +1,33 @@
+import { StyleSheet } from 'react-native';
+import { colors } from './theme';
+
+export const styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: colors.bg, width: '100%', maxWidth: 480, alignSelf: 'center' },
+  center: { flexGrow: 1, justifyContent: 'center', padding: 28, gap: 14 },
+  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 16, paddingVertical: 12, borderBottomWidth: 1, borderColor: colors.line },
+  logo: { fontSize: 23, fontWeight: '800', color: colors.text, letterSpacing: -0.8 },
+  accent: { color: colors.accent },
+  text: { color: colors.text, fontSize: 14, lineHeight: 20 },
+  bold: { color: colors.text, fontWeight: '700' },
+  muted: { color: colors.muted, fontSize: 13 },
+  title: { color: colors.text, fontSize: 18, fontWeight: '700' },
+  textCenter: { textAlign: 'center' },
+  error: { color: colors.danger, textAlign: 'center', padding: 6 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  between: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  grow: { flex: 1 },
+  input: { backgroundColor: colors.card, color: colors.text, borderRadius: 10, padding: 13 },
+  button: { backgroundColor: colors.accent, borderRadius: 10, padding: 13, alignItems: 'center' },
+  buttonText: { color: '#fff', fontWeight: '800' },
+  card: { paddingVertical: 12, paddingHorizontal: 14, gap: 10, borderBottomWidth: 1, borderColor: colors.line },
+  photo: { width: '100%', aspectRatio: 1, borderRadius: 10, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
+  fill: { position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' },
+  ring: { padding: 2, borderRadius: 60, borderWidth: 2, borderColor: colors.accent },
+  story: { alignItems: 'center', gap: 6, marginRight: 14 },
+  tabs: { flexDirection: 'row', justifyContent: 'space-around', paddingVertical: 12, borderTopWidth: 1, borderColor: colors.line },
+  stat: { alignItems: 'center', flex: 1 },
+  grid: { flexDirection: 'row', flexWrap: 'wrap' },
+  tile: { width: '33.333%', aspectRatio: 1, padding: 1 },
+  outline: { borderWidth: 1, borderColor: colors.line, borderRadius: 8, paddingVertical: 8, alignItems: 'center', alignSelf: 'stretch' },
+  viewer: { flex: 1, backgroundColor: colors.bg, justifyContent: 'center', padding: 16, gap: 16 },
+});
